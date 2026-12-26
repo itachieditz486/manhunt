@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "vexmanhunt",
+  "version": "3.0.0",
+  "name": "VexBot Manhunt",
+  "environment": "*",
+  "entrypoints": { "main": ["manhunt.ManhuntMod"] },
+  "mixins": ["vexmanhunt.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "vexbot": "*"
+  }
+}

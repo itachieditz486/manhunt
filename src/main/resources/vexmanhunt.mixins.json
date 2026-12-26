@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "manhunt.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["ControllerMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
